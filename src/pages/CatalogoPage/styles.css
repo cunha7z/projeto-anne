@@ -97,6 +97,11 @@
   border-top-color: var(--coral-bahia);
 }
 
+.service-cards article:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .service-cards article:hover {
   transform: translateY(-8px);
   border-color: rgba(188, 106, 118, 0.25);
@@ -131,6 +136,10 @@
   padding-bottom: 16px;
   border-bottom: 1px solid var(--borda);
   font-size: clamp(1.45rem, 2vw, 1.85rem);
+}
+
+.service-cards article:first-child h2 {
+  font-size: clamp(1.35rem, 1.8vw, 1.65rem);
 }
 
 .service-cards article p {

@@ -24,7 +24,7 @@ export default function CatalogoPage() {
                         <img src={saudali} alt="Ativação da marca Saudali" />
                     </div>
                     <span>01</span>
-                    <h2>Coordenação/Produção</h2>
+                    <h2>Coordenação | Produção</h2>
                     <p>Produção - Cerimônia de inauguração da nova sede da Agu</p>
                     <p>Supervisão - Panfletagem O Boticário</p>
                     <p>Coordenação - Ativação da marca Saudali em bares</p>
