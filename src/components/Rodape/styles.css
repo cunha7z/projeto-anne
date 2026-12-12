@@ -1,0 +1,25 @@
+.rodape {
+  min-height: 82px;
+  padding: 20px clamp(24px, 6vw, 88px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: rgba(255, 255, 255, 0.88);
+  background: linear-gradient(120deg, #4b3d5e 0%, #775f7b 58%, #a66f7c 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.rodape p {
+  margin: 0;
+}
+
+@media (max-width: 620px) {
+  .rodape {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

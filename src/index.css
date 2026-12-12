@@ -1,0 +1,66 @@
+:root {
+  --azul-pelourinho: #9b87b4;
+  --azul-profundo: #4b3d5e;
+  --ceu-bahia: #c8d7e5;
+  --amarelo-solar: #dcbf83;
+  --coral-bahia: #bc6a76;
+  --areia: #fdf8f6;
+  --branco: #fffefd;
+  --verde-bahia: #82988a;
+  --rosa-bahia: #dba7ad;
+  --lavanda-bahia: #c8b5d2;
+  --rosa-claro: #f5e9e9;
+  --texto: #4f4652;
+  --texto-suave: #837583;
+  --borda: rgba(126, 94, 125, 0.13);
+  --sombra: 0 24px 70px rgba(91, 63, 91, 0.12);
+  --sombra-suave: 0 12px 36px rgba(91, 63, 91, 0.08);
+
+  --sans: "Manrope", "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  --heading: "DM Serif Display", Georgia, "Times New Roman", serif;
+
+  font: 17px/1.6 var(--sans);
+  color: var(--texto);
+  background: var(--areia);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(219, 167, 173, 0.16), transparent 19rem),
+    radial-gradient(circle at 92% 76%, rgba(200, 181, 210, 0.18), transparent 22rem),
+    linear-gradient(180deg, #fffdfc 0%, var(--areia) 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--azul-profundo);
+}
+
+h1 {
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+}
+
+h2 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 0;
+}

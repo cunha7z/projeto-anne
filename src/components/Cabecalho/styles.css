@@ -1,0 +1,83 @@
+header {
+  height: 84px;
+  padding: 0 clamp(24px, 6vw, 88px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 254, 253, 0.82);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(188, 106, 118, 0.10);
+  box-shadow: 0 8px 30px rgba(91, 63, 91, 0.04);
+  position: relative;
+  z-index: 10;
+}
+
+header > a {
+  color: var(--azul-profundo);
+  font-family: var(--heading);
+  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 42px);
+}
+
+header nav a {
+  color: var(--texto);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+  position: relative;
+  padding: 29px 0 25px;
+}
+
+header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 18px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--coral-bahia), var(--rosa-bahia));
+  transition: right 180ms ease;
+}
+
+header nav a:hover::after,
+header nav a.active::after {
+  right: 0;
+}
+
+@media (max-width: 620px) {
+  header {
+    height: auto;
+    min-height: 76px;
+    padding: 14px 20px;
+    align-items: center;
+  }
+
+  header > a {
+    font-size: 1.1rem;
+  }
+
+  header nav {
+    gap: 12px;
+  }
+
+  header nav a {
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    padding: 14px 0 10px;
+  }
+
+  header nav a::after {
+    bottom: 4px;
+  }
+}
